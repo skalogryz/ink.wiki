@@ -1,0 +1,8 @@
+Ink translation.
+
+There's no native localization support in Ink, thus it needs to be added externally.
+
+One of the commonly used methods is [https://www.gnu.org/software/gettext/ gettext]. The only issue is to generate translations for it. The method could be used to look up translation strings.
+
+The "gettenc" (gette[xt]+[i]nc) is to be used to parse out .ink script and pull out the translation strings.
+
