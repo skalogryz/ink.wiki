@@ -2,7 +2,7 @@ Ink translation.
 
 There's no native localization support in Ink, thus it needs to be added externally.
 
-One of the commonly used methods is [https://www.gnu.org/software/gettext/ gettext]. The only issue is to generate translations for it. The method could be used to look up translation strings.
+One of the commonly used methods is [https://www.gnu.org/software/gettext/ gettext]. The only issue is to generate translations for it. The method could be used to look up translation strings. ('''gettext''' provides a great set of tools for track and manage translations. Also there are plenty of open source and free tools to make the translation)
 
 The "gettenc" (gette[xt]+[i]nc) is to be used to parse out .ink script and pull out the translation strings.
 
@@ -31,7 +31,7 @@ translated story:
  ->END
 Since the translate story is generated automatically based on the source story and translation files, there would/should not be a risk of loosing information.
 ===Pros===
-* the composite strings MIGHT be used easier. 
+* the composite strings MIGHT be used easier. But the translator still has to be "ink" aware in some cases.
 ===Cons===
 * have to deal with a separate story file
 
