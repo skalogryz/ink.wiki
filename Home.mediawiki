@@ -32,6 +32,7 @@ translated story:
 Since the translate story is generated automatically based on the source story and translation files, there would/should not be a risk of loosing information.
 ===Pros===
 * the composite strings MIGHT be used easier. But the translator still has to be "ink" aware in some cases.
+* no need to provide the additional translation (.mo) files
 ===Cons===
 * have to deal with a separate story file
 
