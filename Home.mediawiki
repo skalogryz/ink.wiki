@@ -9,7 +9,8 @@ The "gettenc" (gette[xt]+[i]nc) is to be used to parse out .ink script and pull 
 Later it could be used in several ways.
 
 ==In host==
-The translation can be performed by the host and translating the resulting lines.
+The translation can be performed by the host and translating the resulting lines. 
+Instead of showing '''text''' suggested by the Ink runtime, the translation string is looked up first.
 
   if (story.canContinue)
   {
