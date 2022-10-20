@@ -6,3 +6,31 @@ One of the commonly used methods is [https://www.gnu.org/software/gettext/ gette
 
 The "gettenc" (gette[xt]+[i]nc) is to be used to parse out .ink script and pull out the translation strings.
 
+Later it could be used in several ways.
+
+==In Host==
+The translation can be performed by the host and translating the resulting lines.
+
+  if (story.canContinue)
+  {
+    story.Continue(); 
+    str = _(story.text); // show that translated string
+  }
+===Pros===
+* very easy for "simple text" stories
+===Const===
+* "composite" strings could not be used easily. Thus stories/games that rely on building complex games might not benefit from that.
+==Translate the Wholesstory==
+The .ink script ITSELF is translated and and a stand-alone story is generated.
+the source story:
+ hello world
+ ->END
+translated story:
+ hola mundo
+ ->END
+Since the translate story is generated automatically based on the source story and translation files, there would/should not be a risk of loosing information.
+==Pros==
+* the composite strings MIGHT be used easier. 
+==Cons==
+* have to deal with a separate story file
+
